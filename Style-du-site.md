@@ -1,8 +1,10 @@
 Choix des polices:
 <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Pridi:wght@600&family=Roboto&display=swap" rel="stylesheet">
+```css
 font-family: 'Berkshire Swash', cursive;
 font-family: 'Pridi', serif;
 font-family: 'Roboto', sans-serif;
+```
 
 Choix des couleurs:
 /* Color Theme Swatches in Hex /
